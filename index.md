@@ -31,4 +31,4 @@ You can remove the extension at any time to stop all access.
 You can clear extension storage via browser settings to remove saved preferences.
 
 ## Contact
-Replace this line with your contact email before publishing.
+Niels.Creces@appsysictgroup.com
